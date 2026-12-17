@@ -16,7 +16,7 @@ images:
   - src: ./ainki-add.png
     alt: The screen for adding a card with AI to the Turkish deck, with a Word field and an optional Sentence field.
   - src: ./ainki-check-cards.png
-    alt: The check screen for a card made by the AI from the Turkish word "arkadaş" and a sentence, showing the translation "amico" and an explanation that splits the example sentence into its endings, with Edit, Regenerate and Save 2 cards buttons.
+    alt: The check screen for a card made by the AI from the Turkish word "arkadaş" and a sentence, showing the translation "friend" and an explanation that splits the example sentence into its endings, with Edit, Regenerate and Save 2 cards buttons.
   - src: ./ainki-study-question.png
     alt: Studying the Turkish deck, with the word "arkadaş" shown and a Show answer button.
   - src: ./ainki-study-answer.png
