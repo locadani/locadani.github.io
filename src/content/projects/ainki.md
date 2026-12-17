@@ -4,7 +4,7 @@ context: personal
 start: 2026-12
 repo: https://github.com/locadani/AInki
 summary: A self-hosted, multi-user spaced repetition app where cards are made with AI, typed or spoken, and studied with FSRS. Unlike the desktop app, it is reachable from anywhere with an internet connection.
-tech: [rust, axum, svelte, typescript, postgresql, docker, github-actions, openai, vitest, playwright, claude-code]
+tech: [rust, axum, svelte, typescript, postgresql, docker, google-cloud, github-actions, openai, vitest, playwright, claude-code]
 ---
 
 The rebuild of my Anki uploader, after it showed where the setup falls short: it only works
@@ -21,4 +21,4 @@ A Rust backend in Axum on PostgreSQL, where the core rules never depend on the w
 and a SvelteKit front end built to static files that the server serves. API tests run against
 a real database, and Playwright covers the browser.
 
-Not deployed yet.
+Live at [locadani.github.io/ainki](/ainki).

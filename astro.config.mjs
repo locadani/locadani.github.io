@@ -11,6 +11,7 @@ export default defineConfig({
   integrations: [sitemap()],
   // Short, shareable links to the live apps; built as static meta-refresh pages.
   redirects: {
+    '/ainki': 'https://ainki-289950708951.europe-west3.run.app/',
     '/smoke-tracker': 'https://smoke-tracker-652140494466.europe-west3.run.app/',
     '/whichride': 'https://whichride-1034831276867.europe-west3.run.app/',
   },
