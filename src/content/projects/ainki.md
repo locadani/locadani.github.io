@@ -3,7 +3,7 @@ title: AInki
 context: personal
 start: 2026-12
 repo: https://github.com/locadani/AInki
-summary: A self-hosted, multi-user spaced repetition app where cards are made with AI, typed or spoken, and studied with FSRS.
+summary: A multi-user spaced repetition app where cards are made with AI, typed or spoken, and studied with FSRS.
 tech: [rust, axum, svelte, typescript, postgresql, docker, google-cloud, github-actions, openai, vitest, playwright, claude-code]
 imageCaptions: false
 images:
