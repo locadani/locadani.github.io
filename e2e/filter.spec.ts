@@ -95,7 +95,7 @@ test('every role bar spans the rows of the projects done during it', async ({ pa
   const kpmg = page.locator('.tl-role', { hasText: 'KPMG Italy' });
   const bar = (await kpmg.boundingBox())!;
 
-  for (const title of ['Anki uploader', 'Proficiency assessment platform', 'Cashflow visualization']) {
+  for (const title of ['Proficiency assessment platform', 'Cashflow visualization']) {
     const project = page.locator('[data-entry]', { hasText: title }).first();
     const box = (await project.boundingBox())!;
     const centre = box.y + box.height / 2;
@@ -119,8 +119,9 @@ test('the two columns collapse to one chronological column on a phone', async ({
     ),
   );
   // A phone should read as "here is the job, here is what I built during it".
-  expect(reading.slice(0, 4)).toEqual([
+  expect(reading.slice(0, 5)).toEqual([
     'Backwell Tech Corp',
+    'AInki',
     'Smoke tracker',
     'whichride',
     'Customer Intelligence',
@@ -210,10 +211,10 @@ test('a card names the organisation it was built for, and nothing for a personal
   // The roles column already shows which job a personal project ran alongside.
   await page.getByRole('button', { name: 'Clear' }).click();
   await showAll(page);
-  await chip(page, 'spring-boot').click();
-  const anki = page.locator('[data-entry][data-match="true"]').first();
-  await expect(anki).toContainText('Personal');
-  await expect(anki).not.toContainText('KPMG');
+  await chip(page, 'htmx').click();
+  const personal = page.locator('[data-entry][data-match="true"]').first();
+  await expect(personal).toContainText('Personal');
+  await expect(personal).not.toContainText('Backwell');
 });
 
 test('filtering a phone leaves nothing to scroll past', async ({ page }) => {

@@ -59,7 +59,9 @@ export const TECH = {
   svelte: { name: 'Svelte', category: 'framework' },
   webassembly: { name: 'WebAssembly', category: 'framework' },
 
-  // Data stores
+  // Data stores and processing
+  spark: { name: 'Apache Spark', category: 'data' },
+  kafka: { name: 'Kafka', category: 'data' },
   postgresql: { name: 'PostgreSQL', category: 'data' },
   supabase: { name: 'Supabase', category: 'data' },
   mongodb: { name: 'MongoDB', category: 'data' },

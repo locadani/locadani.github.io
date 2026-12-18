@@ -5,7 +5,7 @@ location: Milan, Italy
 start: 2017-09
 end: 2023-07
 kind: education
-tech: [rust, java, cpp, python]
+tech: [rust, java, cpp, python, spark, kafka]
 ---
 
 - Master's thesis: a state-of-the-art analysis of GPU computing with Rust
